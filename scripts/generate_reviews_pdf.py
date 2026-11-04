@@ -335,6 +335,8 @@ def build_pdf(csv_path: str, output_path: str):
 
 if __name__ == '__main__':
     import shutil
+import utils.transport
+import utils.session
     csv_file = '/Users/nugen/Documents/Kirat-Civil-And-Interiors/reviews-sheet.csv'
     primary_pdf = '/Users/nugen/Documents/Kirat-Civil-And-Interiors/Elegant_Contractors_And_Interiors_Reviews_Sheet.pdf'
     legacy_pdf = '/Users/nugen/Documents/Kirat-Civil-And-Interiors/Kirat_Civil_And_Interiors_Reviews_Sheet.pdf'
